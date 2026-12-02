@@ -58,7 +58,7 @@ test("runs a full 3-member, 3-round circle with wallet-signed testnet transactio
 
   // Create the circle.
   currentStep = "create_circle";
-  await creator.page.goto("/");
+  await creator.page.goto("/create");
   await connectWallet(creator.page, addresses[0]);
   await creator.page.getByRole("button", { name: "+ Add member" }).click();
   for (const [i, address] of addresses.entries()) {
