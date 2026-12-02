@@ -18,7 +18,7 @@ const FIVE_MEMBERS = [
 test("connects and disconnects a Freighter-compatible wallet", async ({ page }) => {
   const keypair = Keypair.random();
   await installFakeFreighter(page, keypair);
-  await page.goto("/");
+  await page.goto("/create");
 
   await connectWallet(page, keypair.publicKey());
   const header = page.getByRole("banner");
@@ -47,7 +47,7 @@ test("validates the create-circle form before asking the wallet to sign", async 
   const keypair = Keypair.random();
   const signed: string[] = [];
   await installFakeFreighter(page, keypair, { onSign: (tx) => signed.push(tx.hash) });
-  await page.goto("/");
+  await page.goto("/create");
   await connectWallet(page, keypair.publicKey());
 
   await page.getByPlaceholder("Member 1 address (G…)").fill(keypair.publicKey());
