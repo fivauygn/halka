@@ -50,8 +50,8 @@ Members of circle 33, in payout order: `GAGPTGD45TI5FZUVINBBFRVI57HTWWUEBWQEKTT5
 
 | # | Issue | Found with | Resolution |
 | --- | --- | --- | --- |
-| 1 | Albedo and Hana failed to connect: "does not support the getNetwork function". | Albedo, Hana | Fixed in [795b328](https://github.com/fivauygn/halka/commit/795b328): the network check is skipped only for wallets that cannot report their network; signing requests still carry the Testnet passphrase. |
-| 2 | An account not yet funded on testnet produced a raw "Account not found" error. | Hana | Fixed in [965118b](https://github.com/fivauygn/halka/commit/965118b): the app explains that the account needs testnet funds and points to Friendbot. |
-| 3 | When the wallet window was closed without approving or declining, the app stayed on "Creating…". | Hana | Fixed in [965118b](https://github.com/fivauygn/halka/commit/965118b): after two minutes without an answer the app stops waiting and explains what to do. Nothing is submitted without a signature. |
-| 4 | Joins and deposits by other members appeared only after a reload. | All | Fixed in [965118b](https://github.com/fivauygn/halka/commit/965118b): circle state refreshes every 15 seconds. |
+| 1 | Albedo and Hana failed to connect: "does not support the getNetwork function". | Albedo, Hana | Fixed in [0986308](https://github.com/fivauygn/halka/commit/0986308): the network check is skipped only for wallets that cannot report their network; signing requests still carry the Testnet passphrase. |
+| 2 | An account not yet funded on testnet produced a raw "Account not found" error. | Hana | Fixed in [d2482e6](https://github.com/fivauygn/halka/commit/d2482e6): the app explains that the account needs testnet funds and points to Friendbot. |
+| 3 | When the wallet window was closed without approving or declining, the app stayed on "Creating…". | Hana | Fixed in [d2482e6](https://github.com/fivauygn/halka/commit/d2482e6): after two minutes without an answer the app stops waiting and explains what to do. Nothing is submitted without a signature. |
+| 4 | Joins and deposits by other members appeared only after a reload. | All | Fixed in [d2482e6](https://github.com/fivauygn/halka/commit/d2482e6): circle state refreshes every 15 seconds. |
 | 5 | Signing on the wrong network. | Hana | Working as intended: Hana refuses to sign a Testnet request while set to Mainnet. |
