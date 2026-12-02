@@ -44,7 +44,7 @@ export default function RootLayout({
                     Halka
                   </span>
                 </Link>
-                <span className="rounded-full border border-gold px-2 py-0.5 text-xs font-medium text-gold">
+                <span className="rounded-full border border-gold px-2 py-0.5 text-xs font-medium text-terracotta">
                   Testnet
                 </span>
               </div>
