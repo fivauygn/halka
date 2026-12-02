@@ -104,7 +104,7 @@ contracts) lives in [`web/src/lib/config.ts`](web/src/lib/config.ts). See
 
 | Layer | How | Where |
 | --- | --- | --- |
-| Contract unit tests | `cargo test --workspace` (21 tests) | [`contracts/circle/src/test.rs`](contracts/circle/src/test.rs) |
+| Contract unit tests | `cargo test --workspace` (21 tests, written in Month One; unchanged contract) | [`contracts/circle/src/test.rs`](contracts/circle/src/test.rs) |
 | Web unit and component tests | `npm test` (Vitest, Testing Library) | [`web/src/**/*.test.ts(x)`](web/src/) |
 | Browser tests | `npm run test:e2e` (Playwright, Chrome) | [`web/e2e/`](web/e2e/) |
 | Wallet-signed lifecycle on testnet | `npm run test:e2e` with three funded test accounts | [docs/testnet/browser-e2e-run.md](docs/testnet/browser-e2e-run.md) |
